@@ -1,0 +1,31 @@
+=== https://ya.ru ===
+Success: 5
+Failed: 0
+Errors: 0
+Min: 8001.265ms
+Max: 9744.904ms
+Avg: 8802.000ms
+
+=== https://google.com ===
+Success: 5
+Failed: 0
+Errors: 0
+Min: 5954.938ms
+Max: 7711.563ms
+Avg: 6842.602ms
+
+=== https://vk.com ===
+Success: 5
+Failed: 0
+Errors: 0
+Min: 2820.386ms
+Max: 4881.222ms
+Avg: 3847.554ms
+
+=== https://instagram.com ===
+Success: 0
+Failed: 0
+Errors: 5
+Min: 0.000ms
+Max: 0.000ms
+Avg: 0.000ms
